@@ -13,14 +13,14 @@ LowEnd Forge is a bass-first transcription workbench: isolate the low-end signal
 
 [Download Community Edition](https://hannes-software.com/lowend-forge/download/) · [Product guide](https://hannes-software.com/lowend-forge/) · [Help](https://hannes-software.com/lowend-forge/help/) · [Report a bug](https://github.com/hannes-wan/lowend-forge-official/issues/new?template=bug_report.yml)
 
-## Download LowEnd Forge 0.1.8
+## Download LowEnd Forge 0.1.11
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [lowend-forge-0.1.8-linux-x64.AppImage](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.8/lowend-forge-0.1.8-linux-x64.AppImage) | Portable Linux desktop package |
-| Linux x64 (DEB) | [lowend-forge-0.1.8-linux-x64.deb](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.8/lowend-forge-0.1.8-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
-| Linux x64 (RPM) | [lowend-forge-0.1.8-linux-x64.rpm](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.8/lowend-forge-0.1.8-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
-| Windows x64 | [lowend-forge-0.1.8-windows-x64-setup.exe](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.8/lowend-forge-0.1.8-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [lowend-forge-0.1.11-linux-x64.AppImage](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.11/lowend-forge-0.1.11-linux-x64.AppImage) | Portable Linux desktop package |
+| Linux x64 (DEB) | [lowend-forge-0.1.11-linux-x64.deb](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.11/lowend-forge-0.1.11-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
+| Linux x64 (RPM) | [lowend-forge-0.1.11-linux-x64.rpm](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.11/lowend-forge-0.1.11-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| Windows x64 | [lowend-forge-0.1.11-windows-x64-setup.exe](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.11/lowend-forge-0.1.11-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/lowend-forge/download/).
 
@@ -116,7 +116,7 @@ LowEnd Forge is a desktop workflow. Your working files stay on the machine unles
 
 ## Frequently asked questions
 
-> **Community scope:** Community Edition keeps bass detection and tab viewing free; editing, quantization, projects, and export are optional licensed workflows.
+> **Community scope:** Community Edition is free and includes local audio import, full bass transcription, chord and tab review, playback, .lforge project save/open, and bass-only or no-bass WAV export; the optional permanent unlock adds advanced note editing, quantization, MIDI export, and PDF export.
 
 <details>
 <summary><strong>What's the difference between LowEnd Forge and Soundslice or Guitar Pro for bass transcription?</strong></summary>

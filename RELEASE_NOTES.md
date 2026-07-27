@@ -1,26 +1,8 @@
-# LowEnd Forge 0.1.8
+**LowEnd Forge Community Edition is free to download and use.**
 
-**LowEnd Forge Community Edition is free to download and use.** This release keeps the core desktop workflow available without a subscription requirement.
+LowEnd Forge now keeps its bass-transcription workflow intact while resolving optional Microsoft Store metadata from the live catalog.
 
-## What stands out in this release
-
-- Bass transcription now combines official Basic Pitch onset evidence with CREPE periodicity and bass-specific reattack logic, recovering short or swallowed notes without splitting sustained tones on weak evidence.
-- Portable .lforge projects can embed and integrity-check the original source plus isolated bass and accompaniment stems alongside the complete editable session.
-- The practice mixer now plays the real bass and backing stems with independent gain, mute, and solo control through the shared realtime playback engine.
-- Cancellation is end-to-end and race-safe: stale progress or completion from a cancelled analysis can no longer overwrite a replacement job.
-
-## Choose the right package
-
-- **Linux x64 (APPIMAGE):** `lowend-forge-0.1.8-linux-x64.AppImage` — Portable Linux desktop package
-- **Linux x64 (DEB):** `lowend-forge-0.1.8-linux-x64.deb` — Debian, Ubuntu, Mint, and compatible systems
-- **Linux x64 (RPM):** `lowend-forge-0.1.8-linux-x64.rpm` — Fedora, RHEL, openSUSE, and compatible systems
-- **Windows x64:** `lowend-forge-0.1.8-windows-x64-setup.exe` — Guided Windows installer
-
-## Before you install
-
-- Source audio, separated bass, pitch evidence, and transcription state stay on the desktop during the normal recognition path.
-- Keep the installer filename and checksum together when handing a package to another machine.
-- Read the [help center](https://hannes-software.com/lowend-forge/help/) for supported inputs, workflow boundaries, and troubleshooting.
-- Optional licensed features are described on the website without changing the free Community Edition download.
-
-Full product details: https://hannes-software.com/lowend-forge/
+- The Community workflow still imports local audio, performs bass-stem separation and onset and pitch analysis, and saves the reviewed transcription in versioned .lforge projects.
+- Advanced note editing, quantization, MIDI export, and PDF export keep their existing capability boundary; bass-only and no-bass WAV practice exports remain in Community.
+- StoreContext accepts only the exact durable add-on ID with non-empty localized catalog metadata, refreshes account ownership after the native dialog, and keeps restore independent.
+- The bass separator returns to HTDemucs' native 25% overlap rather than the 75% maximum-overlap pass, removing two redundant inference windows from the five-second release canary while keeping the downstream quiet-note recovery and pitch-guidance stages.
