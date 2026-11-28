@@ -1,7 +1,7 @@
 # LowEnd Forge
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/lowend-forge/download/)
-[![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/lowend-forge/download/) [![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/lowend-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/lowend-forge/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/lowend-forge/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/lowend-forge/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/lowend-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/lowend-forge/)
 
 > Combine separated low-end audio, learned onset evidence, monophonic pitch tracking, and editable four-string tab.
 
@@ -13,14 +13,15 @@ LowEnd Forge is a bass-first transcription workbench: isolate the low-end signal
 
 [Download Community Edition](https://hannes-software.com/lowend-forge/download/) · [Product guide](https://hannes-software.com/lowend-forge/) · [Help](https://hannes-software.com/lowend-forge/help/) · [Report a bug](https://github.com/hannes-wan/lowend-forge-official/issues/new?template=bug_report.yml)
 
-## Download LowEnd Forge 0.1.11
+## Download LowEnd Forge 0.1.12
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [lowend-forge-0.1.11-linux-x64.AppImage](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.11/lowend-forge-0.1.11-linux-x64.AppImage) | Portable Linux desktop package |
-| Linux x64 (DEB) | [lowend-forge-0.1.11-linux-x64.deb](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.11/lowend-forge-0.1.11-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
-| Linux x64 (RPM) | [lowend-forge-0.1.11-linux-x64.rpm](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.11/lowend-forge-0.1.11-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
-| Windows x64 | [lowend-forge-0.1.11-windows-x64-setup.exe](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.11/lowend-forge-0.1.11-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [lowend-forge-0.1.12-linux-x64.AppImage](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.12/lowend-forge-0.1.12-linux-x64.AppImage) | Portable Linux desktop package |
+| Linux x64 (DEB) | [lowend-forge-0.1.12-linux-x64.deb](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.12/lowend-forge-0.1.12-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
+| Linux x64 (RPM) | [lowend-forge-0.1.12-linux-x64.rpm](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.12/lowend-forge-0.1.12-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| macOS universal | [lowend-forge-0.1.12-macos-universal.dmg](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.12/lowend-forge-0.1.12-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [lowend-forge-0.1.12-windows-x64-setup.exe](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.12/lowend-forge-0.1.12-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/lowend-forge/download/).
 
@@ -28,6 +29,7 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why LowEnd Forge exists
@@ -67,7 +69,7 @@ Use the current desktop export actions to write MIDI for pitch-and-timing work o
 ### The chart leaves cleanly
 
 - Use the visible MIDI action for playback or DAW work and PDF for a rendered lesson or rehearsal chart.
-- The backend contains a limited single-measure MusicXML compatibility renderer, but the current desktop UI does not expose it and the file is not a tab handoff.
+- The backend contains a MusicXML compatibility renderer for bass-clef notation. The current desktop UI does not expose it, and the file omits string and fret assignments.
 - Community supports bass detection preview and tab viewing; optional licensed workflows add export, quantization, and advanced editing.
 
 ### A free Community Edition without a subscription leash
@@ -110,9 +112,9 @@ LowEnd Forge is a desktop workflow. Your working files stay on the machine unles
 
 ## Documentation
 
-- [Editing and correcting tab](https://hannes-software.com/lowend-forge/help/editing-tab/)
-- [Export formats and their current boundaries](https://hannes-software.com/lowend-forge/help/export-formats/)
-- [Quickstart: "your first transcription"](https://hannes-software.com/lowend-forge/help/quickstart/)
+- [Editing and correcting bass tab](https://hannes-software.com/lowend-forge/help/editing-tab/)
+- [LowEnd Forge export formats](https://hannes-software.com/lowend-forge/help/export-formats/)
+- [LowEnd Forge quickstart](https://hannes-software.com/lowend-forge/help/quickstart/)
 
 ## Frequently asked questions
 

@@ -1,8 +1,7 @@
 **LowEnd Forge Community Edition is free to download and use.**
 
-LowEnd Forge now keeps its bass-transcription workflow intact while resolving optional Microsoft Store metadata from the live catalog.
+Lowend Forge 0.1.12 adds official Apple Silicon and Intel macOS support for offline bass stem separation, Basic Pitch onset and pitch tracking, four-string tablature editing, and MIDI export via a signed universal DMG and Mac App Store package.
 
-- The Community workflow still imports local audio, performs bass-stem separation and onset and pitch analysis, and saves the reviewed transcription in versioned .lforge projects.
-- Advanced note editing, quantization, MIDI export, and PDF export keep their existing capability boundary; bass-only and no-bass WAV practice exports remain in Community.
-- StoreContext accepts only the exact durable add-on ID with non-empty localized catalog metadata, refreshes account ownership after the native dialog, and keeps restore independent.
-- The bass separator returns to HTDemucs' native 25% overlap rather than the 75% maximum-overlap pass, removing two redundant inference windows from the five-second release canary while keeping the downstream quiet-note recovery and pitch-guidance stages.
+- Brings local bass audio stem separation, onset and monophonic pitch tracking, editable four-string bass tablature, quantization, and MIDI export to Apple Silicon and Intel macOS with Developer ID signing, Apple notarization, and stapled Gatekeeper verification.
+- Adds sandboxed Mac App Store packaging with StoreKit non-consumable permanent unlock support and export-compliance metadata.
+- Synchronizes Linux, Windows, and macOS release manifests and store packaging identifiers on version 0.1.12.
