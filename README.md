@@ -17,7 +17,7 @@
 
 [Why LowEnd Forge](#why-lowend-forge) · [Compare](#how-lowend-forge-compares) · [AI Pipeline](#offline-bass-isolation--transcription-pipeline) · [Demo](#hear-and-read-a-real-conversion-midnight-pocket-groove) · [Play-Along](#4-string-drop-d--5-string-rehearsal-playbook) · [Edit & Export](#fingering-edits-articulations--export-formats) · [Editions](#community-edition-vs-optional-licensed-workflows) · [Downloads](#downloads) · [FAQ](#frequently-asked-questions)
 
-![LowEnd Forge audio-to-bass-tab workbench showing separated bass waveform, chord changes, and synchronized fret numbers.](https://images.hannes-software.com/assets/lowend-forge/screenshots/workbench-overview-9af2ea8a77.webp)
+![LowEnd Forge audio-to-bass-tab workbench showing separated bass waveform, chord changes, and synchronized fret numbers.](https://images.hannes-software.com/assets/lowend-forge/screenshots/workbench-overview-2077982aea.webp)
 
 <sub><strong>LowEnd Forge v0.1.18</strong> on <strong>Midnight Pocket Groove</strong> (<code>E min · 112 BPM</code>) — separated waveform, <code>Em7 → Cmaj7 → Am7 → B7</code> chord strip, 4-string tab with pull-off/slap tags, and dedicated <strong>Bass / Backing / Synth</strong> mixer faders.</sub>
 
@@ -123,7 +123,7 @@ Before loading your own tracks, test the complete audio-to-tab pipeline on **`Mi
 3. **Isolate the bass or mute it to play along:** Version `0.1.18` exposes dedicated **Bass** and **Backing** faders once separated — solo **Bass** to dissect ghost notes and kick-bass lock, or mute it (**NoBass**) to play live with the rest of the band while following the scrolling frets and chords.
 4. **Loop hard fills & save your `.lforge` session free:** Bracket tricky bars with `[` and `]`, toggle looping with `L`, and save a **`.lforge`** project (`Ctrl+S` / `⌘S`) bundling audio, separated tracks, and tab so you never re-run analysis next session.
 
-![LowEnd Forge playback review workspace with Bass solo, NoBass backing faders, and loop markers.](https://images.hannes-software.com/assets/lowend-forge/screenshots/playback-review-6f72744641.webp)
+![LowEnd Forge playback review workspace with Bass solo, NoBass backing faders, and loop markers.](https://images.hannes-software.com/assets/lowend-forge/screenshots/playback-review-446d3718c8.webp)
 
 <sub><strong>Playback review workspace</strong> — dedicated <strong>Bass</strong> and <strong>Backing</strong> faders, A/B loop markers, synchronized chord changes, and real-time tab scrolling for zero-friction play-along rehearsal.</sub>
 
@@ -150,7 +150,7 @@ Before loading your own tracks, test the complete audio-to-tab pipeline on **`Mi
 
 Every note on a bass neck exists in multiple playable positions (for example, `A` on the open A string versus fret `5` on the E string, or `D` on the open D string versus fret `5` on the A string). With **Professional** or **Team**, refine automatic transcriptions — or start from a blank session and double-click strings to write original bass lines from scratch:
 
-![LowEnd Forge editable 4-string and 5-string bass tablature view for adjusting frets, strings, and quantization.](https://images.hannes-software.com/assets/lowend-forge/screenshots/bass-tab-detail-eba7f0b058.webp)
+![LowEnd Forge editable 4-string and 5-string bass tablature view for adjusting frets, strings, and quantization.](https://images.hannes-software.com/assets/lowend-forge/screenshots/bass-tab-detail-11158c4ab3.webp)
 
 <sub><strong>Fretboard & tab editor (Pro / Team)</strong> — click any note to switch strings preserving pitch (<code>S</code>), assign technique markings, fine-tune start timing in <code>10 ms</code> increments, or quantize selected bars.</sub>
 
@@ -194,13 +194,13 @@ Every note on a bass neck exists in multiple playable positions (for example, `A
 
 <div id="downloads"></div>
 
-## Download LowEnd Forge 0.1.18
+## Download LowEnd Forge 0.1.19
 
 LowEnd Forge Community Edition is free to download and use.
 
-- **Linux x64 (AppImage)** [lowend-forge-0.1.18-linux-x64.AppImage](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.18/lowend-forge-0.1.18-linux-x64.AppImage) · 267.8 MiB
-- **macOS universal** [lowend-forge-0.1.18-macos-universal.dmg](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.18/lowend-forge-0.1.18-macos-universal.dmg) · 262.4 MiB
-- **Windows x64** [lowend-forge-0.1.18-windows-x64-setup.exe](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.18/lowend-forge-0.1.18-windows-x64-setup.exe) · 273.6 MiB
+- **Linux x64 (AppImage)** [lowend-forge-0.1.19-linux-x64.AppImage](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.19/lowend-forge-0.1.19-linux-x64.AppImage) · 268.0 MiB
+- **macOS universal** [lowend-forge-0.1.19-macos-universal.dmg](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.19/lowend-forge-0.1.19-macos-universal.dmg) · 263.4 MiB
+- **Windows x64** [lowend-forge-0.1.19-windows-x64-setup.exe](https://github.com/hannes-wan/lowend-forge-official/releases/download/v0.1.19/lowend-forge-0.1.19-windows-x64-setup.exe) · 273.9 MiB
 
 [SHA-256 checksums](SHA256SUMS) · [Installation help](https://hannes-software.com/lowend-forge/download/)
 
